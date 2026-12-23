@@ -1,5 +1,7 @@
 # lumbung-design
 
+> **Core bisnis Lumbung:** Lumbung mengumpulkan hasil panen petani, menyortirnya, lalu mendistribusikannya. [Selengkapnya](https://github.com/Coding-Skuy/Lumbung-TownHall/blob/main/platform/versions/v1.0.1/BRD/00-ikhtisar.md).
+
 Desain produk Lumbung: token, alur gudang, dan struk fee.
 
 ## Figma
